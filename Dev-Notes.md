@@ -1,6 +1,7 @@
 <h1>Dev Notes</h1>
 
 2/12/21
+
 **Map Development** – For the initial sprint of map development I have achieved a lot. I began with the production of the two different home bases for each team. There will be team winter and team desert (tentative) to match the themes of the map.  
 
 **Home Base Themes** – Each side has its own color scheme in order to match the theme of each side. The winter side I went with a white and gold color scheme with icy blue water in order to match the winter theme. On the other side I featured a black and silver color scheme with orange glowing accents. This feels like a darker/evil side which is opposite of the light and bright winter side and naturally gives a feel of the two being opposite and pose threats to one another. 

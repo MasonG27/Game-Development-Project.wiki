@@ -75,4 +75,15 @@ time between enemy t2 towers
 
 2/19/21
 
+- Made significant changes to dev notes
 
+**Lane Design**
+- Added rocky/desert path
+- Added walls to seperate path from scenery
+- Added stairs for the turret platform
+- Added castle walls and towers
+- Added wooden door to frame
+- Added desert/castle debris
+- Added metal fire cage
+- Added stone archway
+- Added dead trees

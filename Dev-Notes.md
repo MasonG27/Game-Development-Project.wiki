@@ -1,59 +1,72 @@
+<h1>Dev Notes</h1>
+
 2/12/21
-Map Development – For the initial sprint of map development I have achieved a lot. I began with the production of the two different home bases for each team. There will be team winter and team desert (tentative) to match the themes of the map.
+**Map Development** – For the initial sprint of map development I have achieved a lot. I began with the production of the two different home bases for each team. There will be team winter and team desert (tentative) to match the themes of the map.  
 
-Home Base Themes – Each side has its own color scheme in order to match the theme of each side. The winter side I went with a white and gold color scheme with icy blue water in order to match the winter theme. On the other side I featured a black and silver color scheme with orange glowing accents. This feels like a darker/evil side which is opposite of the light and bright winter side and naturally gives a feel of the two being opposite and pose threats to one another.
+**Home Base Themes** – Each side has its own color scheme in order to match the theme of each side. The winter side I went with a white and gold color scheme with icy blue water in order to match the winter theme. On the other side I featured a black and silver color scheme with orange glowing accents. This feels like a darker/evil side which is opposite of the light and bright winter side and naturally gives a feel of the two being opposite and pose threats to one another. 
 
-Home Base Features - Each side features a unique feel to it. One side has 5 starter pads for the 5 characters that the players start on (each one will be chosen at random). There are 3 inhibitor turrets to defend the king. These inhibitors have a smooth transition from the lane to the home base area.
 
-Added 5 starter pads to each starting area
-Added a statue as a temporary king
-Added several waterfalls to the winter side base
-Added orange hues to walls in the desert side base
-Each side got 3 turrets to defend the king
-Added stairs to both sides to add a feel of a more dramatic entrance
-Created 3 different lane entrances and 2 different jungle entrances
-Laning - One of the first things I did when designing the map was to properly disperse the lane towers in order to make sure the timing and length of towers was the same for each side. I did this by finding out how long it takes to go to towers in other MOBAS and I found there was a consensus that lanes are shorter than I expected. The big reasoning in my opinion is that keeping players in the action is super important. Most games that are popular today are ones that are quick, constant action for about 20minutes. Which is what we want to shoot for, so distance between towers/objectives is a crutial part in achieving a goal of play time. To break it down here are some numbers.
+**Home Base Features** - Each side features a unique feel to it. One side has 5 starter pads for the 5 characters that the players start on (each one will be chosen at random). There are 3 inhibitor turrets to defend the king. These inhibitors have a smooth transition from the lane to the home base area. 
+- Added 5 starter pads to each starting area
+- Added a statue as a temporary king
+- Added several waterfalls to the winter side base
+- Added orange hues to walls in the desert side base
+- Each side got 3 turrets to defend the king
+- Added stairs to both sides to add a feel of a more dramatic entrance 
+- Created 3 different lane entrances and 2 different jungle entrances
 
-Timing
 
-start to t2 tower
+**Laning** - One of the first things I did when designing the map was to properly disperse the lane towers in order to make sure the timing and length of towers was the same for each side. I did this by finding out how long it takes to go to towers in other MOBAS and I found there was a consensus that lanes are shorter than I expected. The big reasoning in my opinion is that keeping players in the action is super important. Most games that are popular today are ones that are quick, constant action for about 20minutes. Which is what we want to shoot for, so distance between towers/objectives is a crutial part in achieving a goal of play time. To break it down here are some numbers.  
 
-10, 20, 32sec
+**Timing** 
 
-mid
+start to t2 tower 
 
-10, 18, 25sec
+10, 20, 32sec 
 
-t2 tower to mid (through the river/middle jungle)
+  
 
-20sec
+mid 
 
-time between enemy t2 towers
+10, 18, 25sec 
 
-15sec
+  
 
-Lane Design
+t2 tower to mid (through the river/middle jungle) 
 
-Added a snowy/rocky path for the winter side
-Added a variety of trees, bushes and logs to the side of the lane
-Added purple grass to add some color variety to the scene
-Added elevated platforms for the lane turrets
-Added icy cliffs to give a more environmental feel
-Added ice sickles with a blue hue
-Added fortress walls to blend with the path and statue design
-Added snow particle system
-Side Lane Objectives – Each side lane (duo and solo) will feature a side objective that will spawn periodically. One side will feature a winter themed objective and the other an evil/desert themed objective.
+20sec 
 
-Added vertical rock path
-Added rocks to the wall to give a more nature feel
-Added 6 stone and brass structures
-Added fire embrasures above the structures
-Added a spawn area for a winter themed creature that will provide bonus gold.
-Jungle – Began a general layout for the jungle and what theme I want to go with. It is going to be a very dense rocky jungle. Specifically, for the river area I want it to feel like a cave system. For the outer areas I want it to feel more like a jungle and then they will meet in a smooth, interesting fashion.
+  
 
-Added a water plane across the map
-Added an area for the 2 major objectives
-Added 3 entrances to the side lane
-Added exotic glowing flowers
-Added green gem deposits
-Added stalacite cave rocks
+time between enemy t2 towers 
+
+15sec 
+
+ **Lane Design**
+- Added a snowy/rocky path for the winter side
+- Added a variety of trees, bushes and logs to the side of the lane
+- Added purple grass to add some color variety to the scene
+- Added elevated platforms for the lane turrets
+- Added icy cliffs to give a more environmental feel
+- Added ice sickles with a blue hue
+- Added fortress walls to blend with the path and statue design
+- Added snow particle system
+
+
+**Side Lane Objectives** – Each side lane (duo and solo) will feature a side objective that will spawn periodically. One side will feature a winter themed objective and the other an evil/desert themed objective.  
+- Added vertical rock path 
+- Added rocks to the wall to give a more nature feel
+- Added 6 stone and brass structures
+- Added fire embrasures above the structures
+- Added a spawn area for a winter themed creature that will provide bonus gold.
+
+ 
+
+**Jungle** – Began a general layout for the jungle and what theme I want to go with. It is going to be a very dense rocky jungle. Specifically, for the river area I want it to feel like a cave system. For the outer areas I want it to feel more like a jungle and then they will meet in a smooth, interesting fashion.
+- Added a water plane across the map 
+- Added an area for the 2 major objectives 
+- Added 3 entrances to the side lane
+- Added exotic glowing flowers
+- Added green gem deposits
+- Added stalacite cave rocks
+

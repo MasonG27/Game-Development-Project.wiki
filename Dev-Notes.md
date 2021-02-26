@@ -87,3 +87,17 @@ time between enemy t2 towers
 - Added metal fire cage
 - Added stone archway
 - Added dead trees
+
+***
+
+2/26/21
+
+**Lane Design**
+- Mirrored side lanes
+- Created lanes for midlane
+- Added towers to midlane
+**Jungle**
+- Added cave system following the river
+- Added walls to the jungle on winter side
+- Added moss covered rocks to the jungle
+- Added arch ways in the jungle

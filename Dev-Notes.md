@@ -101,4 +101,7 @@ time between enemy t2 towers
 - Added cave system following the river
 - Added walls to the jungle on winter side
 - Added moss covered rocks to the jungle
-- Added arch ways in the jungle
+- Added arch ways
+- Added spawn platforms for the camps
+- Added entrances from cave to jungle
+- Added traingular statue 

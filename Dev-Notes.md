@@ -1,5 +1,5 @@
 
-2/12/21
+### 2/12/21
 
 **Map Development** – For the initial sprint of map development I have achieved a lot. I began with the production of the two different home bases for each team. There will be team winter and team desert (tentative) to match the themes of the map.  
 
@@ -73,7 +73,7 @@ time between enemy t2 towers
 
 ***
 
-2/19/21
+### 2/19/21
 
 - Made significant changes to dev notes
 

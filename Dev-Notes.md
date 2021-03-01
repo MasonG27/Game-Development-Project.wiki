@@ -14,6 +14,7 @@
 - Each side got 3 turrets to defend the king
 - Added stairs to both sides to add a feel of a more dramatic entrance 
 - Created 3 different lane entrances and 2 different jungle entrances
+![](https://imgur.com/a/kZyUZ8c)
 
 
 **Laning** - One of the first things I did when designing the map was to properly disperse the lane towers in order to make sure the timing and length of towers was the same for each side. I did this by finding out how long it takes to go to towers in other MOBAS and I found there was a consensus that lanes are shorter than I expected. The big reasoning in my opinion is that keeping players in the action is super important. Most games that are popular today are ones that are quick, constant action for about 20minutes. Which is what we want to shoot for, so distance between towers/objectives is a crutial part in achieving a goal of play time. To break it down here are some numbers.  

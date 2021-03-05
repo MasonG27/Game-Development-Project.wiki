@@ -118,7 +118,7 @@ time between enemy t2 towers
 - Added ferns and grass to the soil
 
 **Camps**
-- Adjusted purple buff camps positions to adhere to the lane better
+- Adjusted purple buff camps positions to flow with the lane better
 - Added orange buff creature (movement speed)
 - Added blue buff creature (mana regen)
 - Added red buff creature (power)

@@ -105,3 +105,20 @@ time between enemy t2 towers
 - Added spawn platforms for the camps
 - Added entrances from cave to jungle
 - Added traingular statue 
+
+
+***
+
+### 3/5/21
+**Jungle**
+- Added all jungle assets to the other 3 sections
+- Added mossy floor tiling
+- Added tropical trees
+- Added mossy rocks and soil where the tiles meet the rocks
+- Added ferns and grass to the soil
+**Camps**
+- Adjusted purple buff camps positions to adhere to the lane better
+- Added orange buff creature (movement speed)
+- Added blue buff creature (mana regen)
+- Added red buff creature (power)
+- Added purple buff creature (attack speed)

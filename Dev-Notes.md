@@ -116,6 +116,7 @@ time between enemy t2 towers
 - Added tropical trees
 - Added mossy rocks and soil where the tiles meet the rocks
 - Added ferns and grass to the soil
+
 **Camps**
 - Adjusted purple buff camps positions to adhere to the lane better
 - Added orange buff creature (movement speed)

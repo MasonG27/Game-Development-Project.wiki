@@ -123,3 +123,30 @@ time between enemy t2 towers
 - Added blue buff creature (mana regen)
 - Added red buff creature (power)
 - Added purple buff creature (attack speed)
+
+
+***
+
+### 3/12/21
+**Characters**
+- Added Kwang as a playable character
+- Added Camera zoom change
+- Added death animation to Kwang
+- Added Wolf as first camp enemy
+- Added hit animation to Wolf
+- Added death animation to Wolf
+
+**Combat BP**
+- Added Melee overlap box
+- Added tag system (Enemy)
+- Added apply damage (set at 20)
+- Added AnyDamage event
+- Added health subtraction system to Kwang
+- Added print string for health
+- Added health subtraction system to Wolf
+
+**Collision Notify**
+- Created a beginning notifier function
+- Created ending notifier function
+- Created notifier name (MeleeAttack)
+- Added notifier to each of kwangs 4 different attack animations

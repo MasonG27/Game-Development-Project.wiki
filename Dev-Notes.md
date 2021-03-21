@@ -150,3 +150,24 @@ time between enemy t2 towers
 - Created ending notifier function
 - Created notifier name (MeleeAttack)
 - Added notifier to each of kwangs 4 different attack animations
+
+
+***
+
+### 3/19/21
+**Combat System**
+- Created new character template for basic enemy AI
+- Increased capsule size on enemies for better hit detection
+- Added and removed several animation blueprints and delays
+- Added collision combat system (AttackRange) to red buff
+- Added collision combat system for both hands
+- Created several different boolean variables to set when red buff can attack
+- Created a custom event to set AIController focus
+- Created a custom die event to destroy actor
+
+**Animations**
+- Removed animation sequence blueprints
+- Added new state machines in animation graph
+- Added animation update blueprint for speed and attack check (IsAlive)
+- Added notifyer of start/end swing
+- Created custom montage of right hit

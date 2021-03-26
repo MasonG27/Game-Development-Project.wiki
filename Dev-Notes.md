@@ -171,3 +171,21 @@ time between enemy t2 towers
 - Added animation update blueprint for speed and attack check (IsAlive)
 - Added notifyer of start/end swing
 - Created custom montage of right hit
+
+***
+
+### 3/26/21
+
+**UI**
+- Added level/experience bar to player
+- Created blueprints for experience gain on kill
+- Created blueprints for max experience until level up
+- Added gold system to player
+- Created blueprints for starting gold
+- Created blueprints for gaining gold on kill
+- Added UI for health and mana for player
+- Added base health and mana regen for player
+- Added health bar to red buff
+- Added ability cards to player
+- Added health potion
+- Added health potion use animation

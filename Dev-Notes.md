@@ -189,3 +189,18 @@ time between enemy t2 towers
 - Added ability cards to player
 - Added health potion
 - Added health potion use animation
+
+### 4/2/21
+
+**Small Fixes**
+- Created custom layout in photoshop for load screen
+- Created blueprints for play and quit buttons
+- Added hover function to play and quit buttons
+- Fixed health potion resolution to fit box
+- Added level up emitter for player
+- Added spawn emitter to red buff
+- Added death emitter to red buff
+- Adjusted damage values for both player and red buff
+- Added fire to the red buff camp
+- Added vegetation to red buff camp
+- Changed camp platform to lava 

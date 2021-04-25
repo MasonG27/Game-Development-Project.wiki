@@ -264,3 +264,6 @@ time between enemy t2 towers
 - Created blueprint system for both Dawn and Dusk Minion.
 - Added target point, waypoint system.
 - Added ability to move to opponent minion when in specific range.
+- Added health variable to both minions
+- Added damage blueprint to each minion
+- Added animation blueprint for each minion

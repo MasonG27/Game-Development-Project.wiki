@@ -204,3 +204,63 @@ time between enemy t2 towers
 - Added fire to the red buff camp
 - Added vegetation to red buff camp
 - Changed camp platform to lava 
+
+***
+
+### 4/9/21
+
+**Turret**
+- Applied idle animation for deactivate state
+- Applied attack animaiton for active state
+- Created sphere overlap detection system
+- Created if boolean for activation
+- Created blueprint system for rotations
+- Created blueprint loop system for firing projectile
+
+**Projectile**
+- Created event overlap to apply damage to player
+- Added an explosion emitter when it contacts the player
+
+**Player Abilities**
+- Added Q ability
+- Added lightning particle effect to ability
+- Added cooldown system to ability
+- Added mana potion
+- Added cooldown system for mana potion
+
+***
+
+### 4/16/21
+
+**Sounds**
+- Added announcer asset pack
+- Added begin play sound
+- Added sound for when player dies
+- Added sound for players sword swing
+- Added punch sound for red buff
+- Added sound for when towers get destroyed
+- Added sound for when red buff spawns
+- Added sound for when red buff dies
+- Added sound for when player levels up
+- Added sound for when player uses ability
+- Added sound for when player uses potion
+
+**Fixes**
+- Added dark desert side tower and functionality (same blueprints as light/winter turret)
+- Added a blueprint so that when the player dies they return to the play/quit screen
+- Changed velocity of turret projectile in order to hit the player more often
+- Changed animation blueprint for players ability to run more smoothly
+- Added blueprint/overlap so that player could damage enemies with ability
+
+***
+
+### 4/23/21
+
+**Gitpage**
+- In order to present my project to my peers I decided to make a showcase website using GitHub pages! In order to present everything in a timely manor, I decided to choose the biggest objectives achieved each month to highlight. I also provided information in the beginning on the thorough documentation of the project and why it is important in this industry. 
+- I believed the best way to convey information for this style of project is explaining a visual image.
+
+**Lane Minions**
+- Created blueprint system for both Dawn and Dusk Minion.
+- Added target point, waypoint system.
+- Added ability to move to opponent minion when in specific range.
